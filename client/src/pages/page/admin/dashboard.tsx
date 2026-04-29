@@ -30,7 +30,7 @@ export default function AdminDashboard() {
         <AdminGuard>
             <div className=" bg-white px-4 py-26" >
                 <h1 className="text-2xl font-semibold">Admin Dashboard</h1>
-                <div className="flex items-center gap-14 ">
+                <div className=" items-center gap-14 ">
                     <button onClick={() => router.push("/page/admin/add-movie")} 
                     className="flex items-center gap-3  mt-3 hover:bg-gray-200 px-4 py-2 rounded-xl font-semibold">
                         <strong ><BiSolidMoviePlay className="w-5 h-5"/></strong> 
@@ -62,7 +62,7 @@ export default function AdminDashboard() {
                     </button>
                 </div>
 
-                <div className="flex items-center gap-14">
+                <div className=" items-center gap-14">
                     <button className="flex items-center gap-3 mt-3 hover:bg-gray-200  px-4 py-2 rounded-xl font-semibold"> 
                         <strong><LiaUserEditSolid  className="w-5 h-5"/></strong>
                         Edit Movie 

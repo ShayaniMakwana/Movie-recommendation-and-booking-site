@@ -2,7 +2,6 @@ import {signIn} from "next-auth/react";
 import { FcGoogle } from "react-icons/fc";
 import { MdOutlineMail } from "react-icons/md";
 import { FaApple } from "react-icons/fa";
-import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { useRouter } from "next/router";
 
@@ -30,13 +29,15 @@ export default function Login({onClose} : {onClose : () => void}) {
             alert("Login Successfully");
             onClose();
         } catch (err) {
-            alert("Somthing went wrong");
+            alert("Somthing went wrong"
+                
+            );
         }
     };
 
     return(
         <>
-        <div className="absolute inset-0 backdrop-blur-2xl flex items-center justify-center ">
+        <div className="fixed inset-0 backdrop-blur-2xl flex items-center justify-center top-0 ">
             <div className=" bg-white p-6 flex justify-between rounded-2xl ">
                 <div>
                     <h1 className="text-black text-2xl text-center font-semibold">Login</h1>
